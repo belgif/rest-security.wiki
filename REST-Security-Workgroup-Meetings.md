@@ -3,8 +3,8 @@
 * Validation of agenda
 * WG progress since the last meeting
 * Review of pull requests
-* Overview of new issues
-* Issues to discuss
+* Overview of issues
+* Topics to discuss
 * Next meeting: date and issues to discuss
 
 ## Meeting 2021-09-14
