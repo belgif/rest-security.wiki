@@ -1,4 +1,13 @@
-## Meeting 2021-14-09
+## Meeting 2021-11-16
+
+* Validation of agenda
+* WG progress since the last meeting
+* Review of pull requests
+* Overview of new issues
+* Issues to discuss
+* Next meeting: date and issues to discuss
+
+## Meeting 2021-09-14
 
 * Validation of agenda
 * Current WG status
@@ -8,7 +17,7 @@
 * Next meeting: date and issues to discuss
 
 
-## Meeting 2021-08-07
+## Meeting 2021-07-08
 
 * Governance Tools for the Workgroup
   * Version Control: Git
