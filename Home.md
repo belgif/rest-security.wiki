@@ -1,6 +1,5 @@
-Welcome to the rest-security wiki!
+Welcome to the GCloud REST Security Workgroup wiki!
 
-Please visit here for Meetings:
-https://github.com/belgif/rest-security/wiki/REST-Security-Workgroup-Meetings
+Visit here for Meetings: https://github.com/belgif/rest-security/wiki/REST-Security-Workgroup-Meetings
 
 Please contact us if you want to contribute and be part of the workgroup.
