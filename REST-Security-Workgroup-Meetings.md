@@ -1,8 +1,18 @@
+## Meeting 2022-01-11
+
+* Validation of agenda
+* WG progress since the last meeting
+* Reviewing the comments of pull requests
+* Overview of issues
+* Topics to discuss
+* Next meeting: date and issues to discuss
+
 ## Meeting 2021-11-16
 
 * Validation of agenda
 * WG progress since the last meeting
 * Review of pull requests
+  * Participants will review the pull request until the next meeting
 * Overview of issues
 * Topics to discuss
 * Next meeting: date and issues to discuss
