@@ -2,7 +2,7 @@
 
 * Validation of agenda
 * WG progress since the last meeting
-* Reviewing the comments of pull requests
+  * Reviewing the comments of pull requests
 * Overview of issues
 * Topics to discuss
 * Next meeting: date and issues to discuss
@@ -11,7 +11,8 @@
 
 * Validation of agenda
 * WG progress since the last meeting
-* Review of pull requests
+  * Philipp updated the guideline and created a pull request
+* Presentation of the pull request
   * Participants will review the pull request until the next meeting
 * Overview of issues
 * Topics to discuss
