@@ -1,3 +1,19 @@
+## Meeting 2022-03-08
+
+* Validation of agenda
+* WG progress since the last meeting
+  * Improvements and clarifications have been done by Philipp according to the comments
+  * Developer point of view for the security guideline has been requested from BOSA developers
+* Overview of issues
+  * There are 11 open issues.
+  * Issues have been discussed.
+* Topics to discuss
+  * GCloud REST Guideline will be migrated under the Belgium domain. It won't be a GCloud guideline anymore. Accordingly, we are going to migrate our guideline to the new domain. 
+  * A new issue will be created to update the broken references after the migration.
+  * Anonymization of IDs in tokens has been brought into the discussion, but currently no one has any experience and use case for this. In the future, we might need to address this as part of our guideline. 
+* Next meeting
+  * The meeting has been scheduled for the 20th of April.
+
 ## Meeting 2022-01-11
 
 * Validation of agenda
