@@ -1,3 +1,24 @@
+## Meeting 2022-04-20
+
+* No progress has been made on the guide content since our last meeting. 
+* Peter added additional comments on Github.
+* A general observation is that the guide focuses primarily on M2M communications and not enough on SPA/mobile applications.
+* Do we have people on the WG with knowledge and experience in REST security in the context of web/mobile applications?
+* Regarding the dataClassification property (as discussed with the FISP guys): is it useful in practice?
+* While on the one hand it forces developers to think about data classification and allows tools to automatically check for policy violations (e.g. at the proxy level), it seems tedious to add it to every request/response as it will probably be ignored by most anyway. If the disadvantages outweigh the advantages, this recommendation should be removed or replaced by something less burdensome (e.g. a mention in the OpenAPI document).
+* Regarding the JWS/JWE requirement: perhaps the resource server signing the responses is sufficient (detached JWS) for most scenarios?
+* Indeed, given our current maturity level and the technology landscape, MUST seems a bit too severe. Even in SOAP WS, signing and encryption are not always used (2-way SSL most of the time).
+* Therefore, unless we get support or additional information from the industry, the recommendation in the guide will be downgraded to a SHOULD.
+* Regarding the comment about converting the HTTP method to a URL suffix, Philipp will provide an example on the Github thread to facilitate discussions.
+* A guy from the Italian government spontaneously contacted us on GitHub regarding a tool they developed to check OpenAPI documents for policy violations. 
+* We will take a look at the tool and Italy's security guidelines, but it probably won't be used because SMALS is also developing a tool based on a different technology (which doesn't mean that we can't learn from it).
+* Regarding the transition from the G-Cloud domain to the Belgif domain, the target was the end of April. Peter will check with Bart if this remains the case.
+
+* Regarding the release of the guide, once we reach consensus on the existing rules, we should release it with a big "draft" warning and a call for feedback with a link to the GitHub repo. We hope this will increase activity a bit, as currently few people are contributing.
+
+* BOSA is documenting OAuth vulnerabilities and may include them in a future version of the guide.
+
+
 ## Meeting 2022-03-08
 
 * Validation of agenda
